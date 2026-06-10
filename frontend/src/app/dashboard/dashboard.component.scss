@@ -1,0 +1,13 @@
+.dashboard {
+  display: grid;
+  gap: 16px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#bitcoinChart {
+  width: 100%;
+  height: 360px;
+  max-height: 360px;
+}

@@ -1,0 +1,7 @@
+ai-engine/data/
+venv/
+.venv/
+env/
+.env/
+frontend/node_modules/
+backend/target/

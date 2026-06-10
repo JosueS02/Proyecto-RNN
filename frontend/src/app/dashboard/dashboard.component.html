@@ -1,0 +1,10 @@
+<section class="dashboard">
+  <h1>Dashboard</h1>
+  <div class="metricas" *ngIf="precioRealSiguiente !== null && prediccionActual !== null">
+    <p>Ultimo Precio Real: ${{ precioRealSiguiente | number:'1.2-2' }}</p>
+    <p>Prediccion de la IA: ${{ prediccionActual | number:'1.2-2' }}</p>
+    <p>Margen de Error: ${{ errorAbsoluto | number:'1.2-2' }} USD</p>
+  </div>
+  <button type="button" (click)="obtenerPrediccion()">Predecir Futuro</button>
+  <canvas id="bitcoinChart"></canvas>
+</section>
